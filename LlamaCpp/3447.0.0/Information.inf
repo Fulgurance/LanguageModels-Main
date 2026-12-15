@@ -16,11 +16,10 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Gemma-2-9b-it-Q4_K_M
     description: Enable gemma model support
-    active: false
     dependencies:
         @LanguageModels-Main:Gemma-2-9b-it-Q4_K_M>=0.0.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
