@@ -14,7 +14,7 @@ class Target < ISM::Software
     def prepareInstallation
         super
 
-        copyFile("#{buildDirectoryPath}llama-*","#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}/")
+        copyFile("#{buildDirectoryPath}llama-*","#{builtSoftwareDirectoryPath}#{rootPath}/")
     end
 
 end
